@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { --background: #0a0a0a; --foreground: #ededed; }
+body { color: var(--foreground); background: var(--background); font-family: Arial, Helvetica, sans-serif; }
+
+@layer components {
+  .prose {
+    @apply text-gray-300;
+    line-height: 1.8;
+    font-size: 1.125rem;
+  }
+  .prose h1 { @apply text-3xl font-bold mt-12 mb-6; }
+  .prose h2 { @apply text-2xl font-semibold mt-10 mb-4; }
+  .prose h3 { @apply text-xl font-medium mt-8 mb-3; }
+  .prose p { @apply mb-6; }
+  .prose ul { @apply list-disc ml-6 mb-6 space-y-2; }
+}
